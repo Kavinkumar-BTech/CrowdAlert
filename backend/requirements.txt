@@ -1,0 +1,13 @@
+ultralytics
+supervision
+opencv-python
+fastapi
+uvicorn[standard]
+numpy
+pandas
+PyJWT
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+reportlab
+sqlalchemy

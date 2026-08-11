@@ -1,0 +1,178 @@
+# ============================================================================
+# OPERATING SYSTEM & EDITOR
+# ============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.project
+.pydevproject
+.settings/
+
+# ============================================================================
+# PYTHON ENVIRONMENT & DEPENDENCIES
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+.vs/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.vim/
+.env.local
+.env.*.local
+
+# ============================================================================
+# ENVIRONMENT VARIABLES
+# ============================================================================
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# ============================================================================
+# ML/AI MODELS (Large binary files - keep only source, not trained weights)
+# ============================================================================
+*.pt
+*.pth
+*.onnx
+*.pb
+*.h5
+*.keras
+!models/**/*.py
+backend/models/ai_models/
+backend/yolov8s.pt
+
+# ============================================================================
+# MEDIA & OUTPUT FILES
+# ============================================================================
+# Generated reports and logs
+backend/output/logs/
+backend/output/reports/
+backend/images/
+backend/videos/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Image cache/temporary files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+
+# ============================================================================
+# ARCHIVES & COMPRESSION
+# ============================================================================
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+*.gz
+
+# ============================================================================
+# DATABASE & DATA FILES
+# ============================================================================
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+backend/output/reports/*.csv
+*.json.bak
+*.yaml.bak
+
+# ============================================================================
+# ARCHIVES/BACKUPS
+# ============================================================================
+backend/_archive/
+*.backup
+*.bak
+*.old
+
+# ============================================================================
+# SYSTEM FILES
+# ============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+*.pot
+*.mo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================================================
+# TESTING
+# ============================================================================
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.hypothesis/
+
+# ============================================================================
+# OS SPECIFIC
+# ============================================================================
+.directory
+.netrwhist
+
+# ============================================================================
+# LOCAL DEVELOPMENT
+# ============================================================================
+.local/
+.cache/
+*.tmp
+temp/
+tmp/
